@@ -1,0 +1,15 @@
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.csproj.AssemblyReference.cache
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form1.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form2.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form3.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form4.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form5.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Form6.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.Properties.Resources.resources
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.csproj.GenerateResource.cache
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\bin\Debug\Eczane_otomasyon.exe.config
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\bin\Debug\Eczane_otomasyon.exe
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\bin\Debug\Eczane_otomasyon.pdb
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.exe
+C:\Users\Ömer faruk\source\repos\Eczane_otomasyon\Eczane_otomasyon\obj\Debug\Eczane_otomasyon.pdb
